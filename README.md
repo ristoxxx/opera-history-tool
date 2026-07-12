@@ -1,0 +1,1 @@
+# opera-history-tool
